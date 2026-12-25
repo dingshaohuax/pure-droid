@@ -1,0 +1,85 @@
+android.ext.services	KEEP	系统扩展服务参与通知排序和自动填充，移除后相关提示可能异常。
+com.google.android.ext.shared	KEEP	系统扩展使用的共享库，移除后依赖它的服务可能无法加载。
+com.google.android.webview	KEEP	许多应用用它显示网页，移除后登录、支付或帮助页面可能空白。
+android.overlay.common	KEEP	厂商为系统框架提供的通用配置，移除可能让系统改用不合适的默认值。
+android.overlay.target	KEEP	这款机型专用的框架资源，移除可能导致界面尺寸或硬件配置不匹配。
+android.qvaoverlay.common	KEEP	高通平台的框架配置，具体覆盖项未确认，移除可能影响系统与硬件适配。
+com.dsi.ant.server	OPTIONAL	连接 ANT+ 心率带、踏频器等运动传感器时需要，不用这类设备可考虑移除。
+com.android.theme.color.black	LOW	未启用黑色强调色时可考虑移除，之后可能无法再选这种配色。
+com.android.bluetoothmidiservice	OPTIONAL	不用蓝牙 MIDI 键盘或电子乐器可考虑移除，音乐软件将无法通过它连接乐器。
+com.android.browser	KEEP	这是 vivo 的浏览器插件，哪些应用用它打开链接未确认，换浏览器也可能受影响。
+com.vivo.bsptest	LOW	用于硬件测试，不做工程检测时可考虑移除，售后排查可能要先恢复。
+vendor.qti.hardware.cacert.server	KEEP	高通硬件服务，具体证书用途未确认，移除可能影响设备认证。
+com.android.calllogbackup	OPTIONAL	无需通过系统备份或迁移通话记录时可考虑移除，换机前先另存记录。
+com.qualcomm.qti.callfeaturessetting	KEEP	高通通话功能设置组件，移除后拨号器中的部分通话选项可能打不开。
+com.android.theme.color.cinnamon	LOW	未启用肉桂色强调色时可考虑移除，之后可能无法再选这种配色。
+com.android.theme.icon_pack.circular.themepicker	LOW	未启用圆形图标包时可考虑移除，主题选择器可能缺少对应样式。
+com.android.theme.icon_pack.circular.settings	LOW	未启用圆形图标包时可考虑移除，设置页可能无法切换到圆形图标。
+com.android.theme.icon_pack.circular.launcher	LOW	未启用圆形图标包时可考虑移除，桌面可能缺少这套图标资源。
+com.android.theme.icon_pack.circular.systemui	LOW	未启用圆形图标包时可考虑移除，系统面板可能缺少这套图标。
+com.android.theme.icon_pack.circular.android	LOW	未启用圆形图标包时可考虑移除，系统通用图标可能无法切换到这套样式。
+com.qualcomm.qti.cne	KEEP	高通网络选择服务，移除可能影响无线局域网与移动数据之间的切换。
+com.android.backupconfirm	KEEP	系统全量备份和还原的授权界面，移除可能导致备份请求无法确认。
+com.android.bluetooth.overlay.common	KEEP	提供本机蓝牙功能配置，移除可能导致配对或音频设备兼容性异常。
+com.android.carrierconfig	KEEP	提供运营商网络参数，移除可能影响高清通话、短信和移动数据。
+com.android.carrierconfig.overlay.common	KEEP	厂商对运营商参数的补充配置，移除可能影响本机对不同手机卡的适配。
+com.android.cellbroadcastreceiver.overlay.common	KEEP	小区广播接收配置，移除可能影响紧急警报在本机的接收或显示。
+com.android.cts.ctsshim	LOW	供安卓兼容性测试使用，不做系统测试可考虑移除，相关测试可能无法通过。
+com.android.cts.priv.ctsshim	LOW	用于验证特权应用的兼容性，不运行安卓兼容性测试可考虑移除。
+com.android.localtransport	OPTIONAL	系统的本地备份通道，确认未使用该通道且已有其他备份后再考虑移除。
+com.android.ons	KEEP	系统用于选择辅助移动网络，移除可能影响多卡设备切换数据网络。
+com.android.phone.overlay.common	KEEP	厂商提供的电话服务配置，移除可能影响本机的手机卡识别或通话功能。
+com.android.networkstack.permissionconfig	KEEP	配置安卓网络组件的权限，移除可能影响联网检测和网络连接的建立。
+com.android.server.telecom.overlay.common	KEEP	系统通话管理服务的配置资源，移除可能影响来电和拨号流程。
+com.android.sharedstoragebackup	OPTIONAL	系统全量备份用它处理共享文件，照片和文档另有备份且不用该功能时再考虑移除。
+com.android.smspush	KEEP	负责分发运营商的 WAP 推送消息，移除可能影响彩信或网络配置消息。
+com.android.systemui.overlay.common	KEEP	系统界面的机型适配资源，移除可能导致状态栏、通知面板布局异常。
+com.android.vendors.bridge.softsim	KEEP	虚拟手机卡服务的桥接组件，与实体卡管理的依赖关系未确认，可能影响切卡。
+com.android.wallpaperbackup	OPTIONAL	不需要系统在换机或还原时恢复壁纸可考虑移除，建议另存壁纸原图。
+com.android.wallpapercropper	OPTIONAL	设置壁纸时可能用它裁剪图片，确认其他工具能独立设置壁纸后再考虑移除。
+com.google.android.overlay.gmsconfig	KEEP	提供谷歌移动服务的系统适配配置，移除可能影响依赖谷歌服务的应用。
+com.qti.dpmserviceapp	KEEP	高通系统服务，本机对它的网络依赖未确认，移除可能影响数据连接。
+com.qti.qualcomm.datastatusnotification	KEEP	向基带传递移动数据、漫游等设置，移除可能导致手机卡上网设置不生效。
+com.qti.service.colorservice	KEEP	高通显示色彩服务，移除可能影响屏幕色彩模式的切换和调节。
+com.qualcomm.atfwd	KEEP	负责转发调制解调器的 AT 指令，移除可能影响设备控制和硬件诊断。
+com.qualcomm.embms	OPTIONAL	运营商的 LTE 多媒体广播服务，确认不用这类直播或组播业务后再考虑移除。
+com.qualcomm.qcrilmsgtunnel	KEEP	高通电话服务与基带之间的消息通道，移除可能影响通话或移动数据。
+com.qualcomm.qti.biometrics.fingerprint.service	KEEP	连接指纹硬件与认证服务，移除可能导致指纹录入、解锁和支付验证失败。
+com.qualcomm.qti.dynamicddsservice	KEEP	用于动态切换默认上网卡，移除可能影响双卡通话期间的移动数据连接。
+com.qualcomm.qti.optinoverlay	KEEP	高通选项界面的配置包，具体控制哪些选项未确认，移除可能改变默认设置。
+com.qualcomm.qti.qms.service.trustzoneaccess	KEEP	涉及高通可信执行环境，调用它的服务未确认，移除可能导致硬件认证异常。
+com.qualcomm.qti.qtisystemservice	KEEP	高通系统扩展服务，本机哪些硬件功能依赖它未确认，移除可能导致相关服务启动失败。
+com.qualcomm.qti.remoteSimlockAuth	KEEP	用于运营商远程卡锁认证，移除可能导致网络解锁请求无法完成。
+com.qualcomm.qti.telephonyservice	KEEP	高通提供的电话服务接口，移除可能影响手机卡管理、拨号或网络注册。
+com.qualcomm.qti.uim	KEEP	该版本提供远程卡锁服务，移除可能影响运营商对手机卡锁定状态的管理。
+com.qualcomm.qti.uimGbaApp	KEEP	使用手机卡进行运营商身份验证，移除可能导致依赖这类验证的网络业务失败。
+com.qualcomm.qti.workloadclassifier	KEEP	高通用于识别应用负载的组件，本机调度策略未确认，移除可能影响性能或耗电。
+com.qualcomm.timeservice	KEEP	协助记录时间调整，移除可能导致重启后时间不准，影响闹钟和验证码。
+com.qualcomm.uimremoteclient	KEEP	远程手机卡连接的客户端，移除可能影响卡状态传递，本机其他依赖未确认。
+com.qualcomm.uimremoteserver	KEEP	提供远程手机卡访问服务，移除可能中断相关连接，与本机电话服务的依赖未确认。
+com.ringclip	LOW	不用内置铃声剪辑时可考虑移除，之后可能无法从设置里截取歌曲片段。
+com.vivo.setupwizard	KEEP	负责 vivo 初次开机和设备设置，移除可能导致重新初始化时卡在引导页。
+com.qti.confuridialer	OPTIONAL	用于通过会议地址加入电话会议，不用运营商的这类会议拨号功能可考虑移除。
+com.google.android.configupdater	KEEP	更新谷歌提供的系统配置，移除后部分安全配置可能无法及时更新。
+com.android.dynsystem	OPTIONAL	用于临时试运行其他安卓系统镜像，不做动态系统测试时可考虑移除。
+com.vivo.epm	KEEP	本机 EPM 的具体职责和调用方未确认，无法排除对 vivo 系统服务的影响。
+com.vivo.faceui	KEEP	提供人脸识别界面，移除可能导致录入人脸或使用人脸解锁时界面异常。
+com.fido.client	KEEP	提供 FIDO 身份认证，移除可能影响已绑定的免密登录或支付验证。
+com.android.theme.icon_pack.filled.launcher	LOW	未启用实心图标包时可考虑移除，桌面可能缺少这套图标资源。
+com.android.theme.icon_pack.filled.android	LOW	未启用实心图标包时可考虑移除，系统通用图标可能无法切换到这套样式。
+com.android.theme.icon_pack.filled.settings	LOW	未启用实心图标包时可考虑移除，设置页可能无法切换到实心图标。
+com.android.theme.icon_pack.filled.themepicker	LOW	未启用实心图标包时可考虑移除，主题选择器可能缺少对应样式。
+com.android.theme.icon_pack.filled.systemui	LOW	未启用实心图标包时可考虑移除，系统面板可能缺少这套图标。
+com.android.internal.systemui.navbar.gestural	KEEP	系统手势导航的基础配置，移除可能导致返回或回到桌面的手势失效。
+com.android.internal.systemui.navbar.gestural_wide_back	KEEP	手势导航的宽边缘返回配置，移除可能影响返回手势的触发范围。
+com.android.internal.systemui.navbar.gestural_narrow_back	KEEP	手势导航的窄边缘返回配置，移除可能导致返回手势灵敏度调节异常。
+com.android.internal.systemui.navbar.gestural_extra_wide_back	KEEP	手势导航的超宽边缘返回配置，移除可能让对应的返回手势设置失效。
+com.google.android.gsf	KEEP	谷歌服务框架参与设备注册，移除可能导致谷歌账号和依赖谷歌服务的应用异常。
+com.google.android.syncadapters.calendar	OPTIONAL	不用谷歌日历同步时可考虑移除，之后本机日历与谷歌账号的日程可能不再同步。
+com.google.android.onetimeinitializer	KEEP	负责谷歌服务的首次初始化，移除可能影响重新设置设备时的账号和服务配置。
+com.google.android.partnersetup	KEEP	用于谷歌服务与厂商系统的适配，移除可能影响设备初始化或相关应用的设置。
+com.google.android.syncadapters.contacts	OPTIONAL	不用谷歌账号同步联系人时可考虑移除，先导出通讯录，避免换机时遗漏联系人。
+com.android.theme.color.green	LOW	未启用绿色强调色时可考虑移除，之后可能无法再选这种配色。
+com.goodix	LOW	汇顶传感器测试工具，不做硬件检测时可考虑移除，售后检测时可能需要恢复。
+com.goodix.deltadiff	LOW	汇顶传感器噪声测试工具，不需要排查硬件干扰时可考虑移除。
+com.android.htmlviewer	OPTIONAL	确认其他浏览器能打开本地 HTML 文件后再移除，否则部分网页附件可能打不开。

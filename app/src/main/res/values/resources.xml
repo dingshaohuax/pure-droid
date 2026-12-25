@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">预装管理</string>
+    <string name="filter_count">%1$s\u2002%2$d</string>
+    <string name="installed_count">已安装\u2002%1$d</string>
+    <string name="missing_count">未安装\u2002%1$d</string>
+    <color name="brand">#0B7562</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#FAFBFA</item>
+        <item name="android:colorAccent">@color/brand</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">#FAFBFA</item>
+        <item name="android:statusBarColor">#FAFBFA</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

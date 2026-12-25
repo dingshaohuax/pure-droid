@@ -1,0 +1,87 @@
+com.vivo.doubletimezoneclock	LOW	提供双时区桌面时钟，不用时先移除桌面上的对应挂件。
+com.android.statementservice	KEEP	核验网站与应用的关联，移除后部分链接可能无法直接打开对应应用。
+com.mobile.cos.iroaming	OPTIONAL	不用厂商流量商店时可考虑移除，之后可能无法购买或启用境外流量套餐。
+com.qualcomm.location	KEEP	高通定位服务参与确定手机位置，移除可能影响地图导航和位置共享。
+com.funtouch.uiengine	KEEP	负责显示锁屏样式，缺失可能导致锁屏内容不完整或操作异常。
+com.qti.ltebc	KEEP	管理运营商的 LTE 多媒体广播，本机与移动网络服务的依赖关系未确认。
+com.qualcomm.qti.modemtestmode	KEEP	涉及基带配置测试，未确认能否独立移除，误删可能影响运营商配置。
+com.android.modulemetadata	KEEP	记录 Android 10 的系统模块清单，缺失会影响系统查询已安装模块。
+com.vivo.livewallpaper.monster	LOW	提供 Monster 动态壁纸，先换成其他壁纸再移除，以免桌面背景改变。
+com.android.mtp	OPTIONAL	手机通过 USB 读取相机等设备的文件时会用到，不接这类设备时再考虑移除。
+com.vivo.networkimprove	KEEP	未确认厂商如何处理弱网连接，移除后网络不稳定时的自动优化可能失效。
+com.android.networkstack.inprocess	KEEP	负责获取网络地址和检测联网状态，缺失可能导致连上无线网络却无法上网。
+com.vivo.networkstate	KEEP	可能为系统提供网络状态信息，未确认哪些联网功能依赖它。
+com.android.theme.font.notoserifsource	LOW	可选的衬线字体组合，未启用这套字体时移除会少一个字体选项。
+com.android.theme.color.ocean	LOW	未使用 Ocean 配色时可考虑移除，之后可能无法选用这款系统强调色。
+com.vivo.omacp	KEEP	接收运营商下发的网络配置，移除后换卡时可能无法自动设置上网接入点。
+com.android.theme.color.orchid	LOW	这款主题提供 Orchid 强调色，先切换到其他配色再考虑移除。
+org.codeaurora.ims	KEEP	支持运营商的高清语音和短信服务，缺失可能导致部分网络下无法通话。
+com.android.hotspot2	OPTIONAL	不用运营商的 Passpoint 热点时可考虑移除，相关在线注册页面可能无法打开。
+com.android.pacprocessor	KEEP	解析自动代理配置脚本，移除可能导致需要代理的公司或校园网络无法访问。
+com.android.proxyhandler	KEEP	为系统自动代理转发网络请求，移除可能使依赖代理的应用连接失败。
+com.android.theme.color.purple	LOW	不使用紫色主题时可考虑移除，之后系统强调色将少一个紫色选项。
+com.qualcomm.qti.qcolor	KEEP	可能参与屏幕色彩调节，本机显示模式是否依赖它尚未确认。
+com.qti.snapdragon.qdcm_ff	KEEP	高通显示色彩管理组件，未确认移除后屏幕校色和色彩模式能否正常工作。
+com.qualcomm.qti.qmmi	LOW	不需要硬件自检时可考虑移除，售后排查故障时可能缺少测试工具。
+com.qualcomm.location.XT	KEEP	高通辅助定位组件，缺失可能使卫星信号较弱时的定位变慢。
+com.android.theme.icon_pack.rounded.settings	LOW	提供设置页的圆角图标，未使用圆角主题时可考虑移除这套图标。
+com.android.theme.icon_pack.rounded.systemui	LOW	圆角主题下会替换部分系统界面图标，未启用该主题时再考虑移除。
+com.android.theme.icon_pack.rounded.android	LOW	系统通用圆角图标资源，使用其他图标风格时移除会少一套样式。
+com.android.theme.icon_pack.rounded.launcher	LOW	为兼容的桌面提供圆角图标，未使用该风格时可考虑移除。
+com.android.theme.icon.roundedrect	LOW	可选的圆角矩形图标外形，先切换到其他形状再移除。
+com.bbk.scene.databaseprovider	KEEP	存放场景桌面的配置数据，尚未确认是否与当前桌面共用，移除可能丢失布局。
+com.bbk.scene.launcher.theme	KEEP	与场景桌面的主题显示有关，未确认移除后能否正常切换和加载桌面。
+com.qualcomm.qti.seccamservice	KEEP	用于安全环境中的相机访问，未确认哪些身份验证功能需要调用它。
+com.vivo.secime.service	KEEP	输入密码时可切换到安全键盘，移除可能使密码输入框无法正常调出键盘。
+com.qualcomm.qti.services.secureui	KEEP	为敏感操作提供受保护的交互界面，移除可能使安全确认窗口无法显示。
+com.android.se	KEEP	为应用提供访问安全元件的接口，缺失可能影响使用安全芯片的卡片服务。
+com.android.shell	KEEP	系统调试工具依赖此包的权限，移除可能妨碍用电脑诊断和恢复应用。
+com.android.simappdialog	OPTIONAL	负责提示安装运营商配套应用，不需要换卡后的安装提醒时再考虑移除。
+com.qualcomm.qti.simcontacts	OPTIONAL	先备份 SIM 卡号码，确认不再需要从卡中导入联系人后再考虑移除。
+com.vivo.sim.contacts	KEEP	为通讯录提供 SIM 卡联系人服务，未确认移除后能否正常读取和同步卡中号码。
+com.vivo.sos	KEEP	支持快捷紧急求助，移除可能影响紧急联系人的呼叫和求助信息发送。
+com.android.theme.color.space	LOW	未选用 Space 配色时可考虑移除，系统将少一种强调色。
+com.android.theme.icon.square	LOW	正方形应用图标样式，当前图标使用其他形状时可考虑移除。
+com.android.theme.icon.squircle	LOW	提供方圆形图标轮廓，未选用时移除会少一种图标外形。
+com.vivo.sps	KEEP	vivo 系统进程管理组件，具体承载的服务未确认，移除可能影响后台功能。
+com.qualcomm.qti.services.systemhelper	KEEP	为高通系统服务提供辅助功能，未确认哪些硬件服务会因缺失它而启动失败。
+com.vivo.systemblur.server	KEEP	提供系统界面模糊效果，未确认锁屏及桌面在缺少该服务时能否正常显示。
+com.android.theme.icon.teardrop	LOW	可选的水滴形图标样式，未启用时移除会减少一种图标形状。
+com.qualcomm.qti.uceShimService	KEEP	涉及运营商通信能力查询，移除后可能无法判断对方是否支持增强消息。
+vendor.qti.iwlan	KEEP	支持通过无线局域网接入运营商网络，移除可能影响无线网络通话。
+com.vivo.vibrator4d	LOW	不使用游戏魔盒的 4D 震感时可考虑移除，游戏开火时的专属振动反馈可能失效。
+com.vivo.singularity	KEEP	为应用内嵌网页提供显示支持，移除可能导致登录页、支付页或帮助页空白。
+com.android.vivo.tws.vivotws	OPTIONAL	不用 vivo 真无线耳机时可考虑移除，配套的连接弹窗和耳机设置可能失效。
+com.vivo.daemonService	KEEP	未确认该后台服务负责维持哪些厂商功能，移除后部分功能可能无法随手机启动。
+com.vivo.sdkplugin	KEEP	为 vivo 账号登录和应用内支付提供安全支持，移除可能导致验证或付款失败。
+com.vivo.vms	KEEP	未确认哪些应用调用 vivo 移动服务，移除后相关应用可能无法连接厂商服务。
+com.bbk.account	KEEP	管理 vivo 账号登录，移除可能影响云端同步和丢失后的设备查找。
+com.vivo.multinlp	KEEP	提供网络辅助定位，缺失可能使地图和天气应用在室内难以确定当前位置。
+com.bbk.theme.resources	KEEP	提供系统主题和壁纸资源，未确认默认桌面及锁屏是否也需要这些素材。
+com.volte.config	KEEP	提供 VoLTE 配置，移除可能导致手机在移动网络下无法正常使用高清通话。
+com.android.vpndialogs	KEEP	负责显示 VPN 连接授权提示，缺失可能导致新的 VPN 应用无法建立连接。
+com.wapi.wapicertmanage	OPTIONAL	不用 WAPI 网络时可考虑移除，之后可能无法导入这类网络的认证证书。
+com.qualcomm.wfd.service	OPTIONAL	不用无线投屏时可考虑移除，之后手机可能无法将画面镜像到电视或显示器。
+com.vivo.wifiengineermode	LOW	不需要无线网络工程测试时可考虑移除，售后排查无线故障时可能少一个入口。
+com.android.wifisettings	KEEP	提供无线网络设置界面，移除可能无法搜索热点、输入密码或修改连接配置。
+com.qti.xdivert	OPTIONAL	不用双卡互转时可考虑移除，移除后可能无法在手机上修改来电转接规则。
+com.android.dialer	KEEP	系统电话应用，移除可能导致无法正常拨号、查看通话记录或接听来电。
+com.android.settings	KEEP	系统设置的主要入口，移除后将难以调整网络、账号和应用权限。
+com.android.mms	KEEP	系统短信应用，移除可能导致无法正常收发短信或查看验证码。
+com.android.phone	KEEP	负责移动网络和 SIM 卡的通话功能，移除可能导致无法拨打或接听电话。
+com.android.providers.telephony	KEEP	存储短信、彩信及移动网络配置，移除可能丢失消息并影响上网。
+com.android.server.telecom	KEEP	协调系统来电和去电，缺失时电话应用可能无法建立或管理通话。
+com.android.providers.contacts	KEEP	保存联系人和通话记录，移除可能永久丢失尚未同步的本地号码。
+com.android.providers.media	KEEP	管理照片、音视频等文件的索引，移除可能导致相册和播放器找不到文件。
+com.android.keychain	KEEP	管理应用访问证书和私钥的授权，移除可能导致企业网络身份验证失败。
+com.vivo.permissionmanager	KEEP	负责 vivo 的应用权限管理，移除可能导致权限开关失效或无法修改。
+com.android.permissioncontroller	KEEP	负责系统运行时授权弹窗，缺失可能使应用无法请求相机、定位等权限。
+com.android.providers.calendar	KEEP	保存日程和提醒，移除可能永久丢失未同步的本地日历事件。
+com.android.packageinstaller	KEEP	提供安装和卸载确认界面，移除可能无法从本地安装应用或正常卸载软件。
+com.android.providers.settings	KEEP	保存系统和安全设置，移除可能破坏配置读取并影响手机启动。
+com.sohu.inputmethod.sogou.vivo	KEEP	出厂预装输入法，若没有可用的备用键盘，重启后可能无法输入解锁密码。
+com.android.externalstorage	KEEP	为系统文件选择器提供存储目录，移除可能导致应用无法选择或保存文档。
+com.android.systemui	KEEP	负责状态栏、通知栏和导航等系统界面，移除可能导致手机无法正常操作。
+com.bbk.launcher2	KEEP	系统预装桌面，移除后按主页键可能找不到桌面和应用入口。
+com.android.providers.downloads	KEEP	负责系统下载任务，移除可能导致浏览器和其他应用无法下载文件。
+android	KEEP	系统框架资源供手机和应用共同使用，缺失会影响系统界面和正常启动。
